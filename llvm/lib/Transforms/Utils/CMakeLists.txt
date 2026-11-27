@@ -19,6 +19,7 @@ add_llvm_component_library(LLVMTransformUtils
   CodeMoverUtils.cpp
   ControlFlowUtils.cpp
   CtorUtils.cpp
+  CountDebugRecords.cpp
   CountVisits.cpp
   Debugify.cpp
   DebugSSAUpdater.cpp
@@ -75,6 +76,7 @@ add_llvm_component_library(LLVMTransformUtils
   ProfileVerify.cpp
   PromoteMemoryToRegister.cpp
   RelLookupTableConverter.cpp
+  RemoveAllDebugRecords.cpp
   ScalarEvolutionExpander.cpp
   SCCPSolver.cpp
   StripConvergenceIntrinsics.cpp
